@@ -58,7 +58,7 @@ export default function SmallProducts({
                                     {product.description}
                                 </p>
 
-                                <p className="mt-4 text-pink-400 font-bold text-xl">
+                                <p className="mt-4 text-lime-400 font-bold text-xl">
                                     ₹{product.price}
                                 </p>
 

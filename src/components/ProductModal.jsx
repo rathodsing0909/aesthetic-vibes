@@ -41,7 +41,7 @@ export default function ProductModal({
                                 {product.name}
                             </h2>
 
-                            <p className="text-pink-400 text-2xl mt-3">
+                            <p className="text-lime-400 text-2xl mt-3">
                                 ₹{product.price}
                             </p>
 

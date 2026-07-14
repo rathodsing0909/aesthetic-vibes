@@ -9,7 +9,7 @@ export default function Navbar() {
       transition={{ duration: 0.6 }}
       className="fixed top-0 left-0 w-full z-50"
     >
-      <div className="backdrop-blur-xl bg-white/5 border-b border-white/10">
+      <div className="bg-black border-b border-lime-300/40">
         <div className="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
 
          
